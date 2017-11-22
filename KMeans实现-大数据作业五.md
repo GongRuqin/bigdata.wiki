@@ -29,7 +29,7 @@ Kmeans.java  [Kmeans]: https://github.com/GongRuqin/bigdata/blob/master/KMeans.j
 运行结果：
 分为四类，进行8次迭代：
 command：
-![](https://github.com/GongRuqin/bigdata/blob/master/command.png)
+![](https://github.com/GongRuqin/bigdata/blob/master/commmand.png)
 
 运行结果：最后的clusteredinstances文件夹中有效内容
 2,1,3	2
@@ -108,4 +108,4 @@ command：
 3,2,3	2
 
 画图：
-![](.https://github.com/GongRuqin/bigdata/blob/master/33迭代.png)
+![](https://github.com/GongRuqin/bigdata/blob/master/33迭代.png)
