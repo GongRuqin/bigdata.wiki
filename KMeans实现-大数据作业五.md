@@ -1,3 +1,7 @@
+代码：
+Kmeans.java  [Kmeans]: https://github.com/GongRuqin/bigdata/blob/master/KMeans.java
+
+
 在三维空间中，进行聚类KMeans。
 源数据：Instance.txt
 内容：
@@ -25,7 +29,7 @@
 运行结果：
 分为四类，进行8次迭代：
 command：
-![](./commmand.png)
+![](https://github.com/GongRuqin/bigdata/blob/master/command.png)
 
 运行结果：最后的clusteredinstances文件夹中有效内容
 2,1,3	2
@@ -52,7 +56,7 @@ command：
 最后一列为所属的类id
 
 画图：
-![](./plot.png)
+![](https://github.com/GongRuqin/bigdata/blob/master/plot.png)
 
 分为四类，进行20次迭代：
 运行结果：
@@ -104,4 +108,4 @@ command：
 3,2,3	2
 
 画图：
-![](./33迭代.png)
+![](.https://github.com/GongRuqin/bigdata/blob/master/33迭代.png)
