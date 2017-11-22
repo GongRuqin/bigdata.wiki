@@ -2,9 +2,9 @@
 Kmeans.java  [Kmeans]: https://github.com/GongRuqin/bigdata/blob/master/KMeans.java
 
 
-在三维空间中，进行聚类KMeans。
-源数据：Instance.txt
-内容：
+在三维空间中，进行聚类KMeans。  
+源数据：Instance.txt. 
+内容：  
 2,1,3
 3,2,5
 4,4,4
