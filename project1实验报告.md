@@ -1,10 +1,10 @@
 *  程序设计说明：  
 _project1.1.jar：_  
 **1. 功能**：主要包含一个java class：WordCount.java，实现中文分词和词频统计，并能根据用户输入的值K，倒序输出大于等于K词频的所有单词和其词频。  
-**2. 用户输入格式：**wordcount <in> <out> [-skip skipPatternFile] k  
+**2. 用户输入格式:**wordcount <in> <out> [-skip skipPatternFile] k  
 <in>为输入路径，<out>为输出路径，k为词频限制，skipPatternFile为自定义停词文件。  
 输出：词频 + 单词  
-**3. 算法设计：**利用之前写的wordcount2.0源码，在此基础上做一定改进。把skippatterns（自己写的stopwords.txt）用作停词，忽略掉一些符号、英文和无意义的副词和介词。  
+**3. 算法设计:**利用之前写的wordcount2.0源码，在此基础上做一定改进。把skippatterns（自己写的stopwords.txt）用作停词，忽略掉一些符号、英文和无意义的副词和介词。  
 分词采用google的ik分词包实现中文分词。  
 排序是自己写了个类，先将一次mapreduce的结果（key，value对）存储在一个临时地址之中，然后将map结果的key和value值交换，按key值也就是词频进行倒序排序，然后进行一次reduce操作。  
 设置一个全局变量k，记下用户输入，在reducer部分进行词频统计和有条件的写入。    
@@ -17,7 +17,7 @@ public static class DescComparator extends WritableComparator实现排序功能
 其中主要由上述第一个类中的public void map(Object key, Text value, Context context) throws IOException, InterruptedException实现数据读入，调用parseSkipFile实现停词，并之后利用IKAnalyzer_2012_u5实现分词。  
 Main类实现所有类的调用和整个mapreduce过程的控制。  
 5.具体代码：  
-`import java.io.BufferedReader;`
+`import java.io.BufferedReader;`  
 `import java.io.FileReader;`
 `import java.io.IOException;`
 `import java.net.URI;`
