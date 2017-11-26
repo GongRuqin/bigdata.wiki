@@ -305,7 +305,7 @@ project1.2.jar
 ![](https://github.com/GongRuqin/bigdata/blob/master/out2.png)  
 
 ### 运行结果文件：  
-[output2](https://github.com/GongRuqin/bigdata/blob/master/output2)  
+[output2](https://github.com/GongRuqin/bigdata/blob/master/ouput2)  
 
 # 不足与可扩展之处：
 两个程序在做停词的时候都得利用patterns文件手动停词，用户友好性不强。因为停词是一个必要的板块，如果程序自动执行（单独写一个类）会好一些。  
