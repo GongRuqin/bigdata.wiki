@@ -295,7 +295,7 @@ project1.2.jar
 
 # 实验说明：
 ## 输入文件：/input1
-使用给定的download_data文件夹。实际上能放倒hdfs上的文件夹数目有限，数据集没那么大。共115个txt文件。跑程序时间大约为20s  
+**使用给定的download_data文件夹。实际上能放倒hdfs上的文件夹数目有限，数据集没那么大。共115个txt文件。跑程序时间大约为20s**  
 ![](https://github.com/GongRuqin/bigdata/blob/master/data.png)
 ![](https://github.com/GongRuqin/bigdata/blob/master/data1.png)
 ![](https://github.com/GongRuqin/bigdata/blob/master/data2.png)
