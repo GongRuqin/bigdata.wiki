@@ -54,10 +54,10 @@ Main类实现所有类的调用和整个mapreduce过程的控制。
 `import org.wltea.analyzer.core.IKSegmenter;`  
 `import org.wltea.analyzer.core.Lexeme;`  
 
-`public class WordCount {`
-    `public static int k = 0;`
-    `public static class ToMapper`
-            `extends Mapper<Object, Text, Text, IntWritable>{`
+`public class WordCount {`  
+    `public static int k = 0;`  
+    `public static class ToMapper`  
+            `extends Mapper<Object, Text, Text, IntWritable>{`  
 
         `static enum CountersEnum { INPUT_WORDS }`
 
