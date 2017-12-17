@@ -6,7 +6,7 @@ TrainingData：
 共45个词语与其tf-idf值构成特征向量。
 对训练集所有文件进行文本向量化：求出所有特征词在每个文件中的出现次数作为tf值，再与其idf相乘，得到新的tf-idf值，构成每个文本属性向量。
 
-step2:进行模型训练：分别用到了knn算法和朴素贝叶斯算法。
+## step2:进行模型训练：分别用到了knn算法和朴素贝叶斯算法。
 
 #  具体代码：
 选取特征词：[TFDIF](https://github.com/GongRuqin/bigdata/blob/master/TFIDF1.java)  
