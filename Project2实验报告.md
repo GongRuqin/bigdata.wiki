@@ -18,7 +18,7 @@ knn算法思想：对于每个测试集的文本向量，求出k个离此向量�
 第一个reduce过程public static class Combiner_Part1进行词频统计，并算出每个单词的tf值（=某单词在某文本出现的次数/所有单词量） 
 还执行了一次自己的partition过程，利用hash函数，将不同文件的输出结果放在不同的结果文件中，方便查看。此路径为输入的临时路径，之后执行过程会有说明。  
 第二个map过程public static class Mapper_Part2统计单词在所有文章出现的次数。  
-第二个reduce过程public static class Reduce_Part2算出单词idf值：某单词在所有文本中出现次数/所有文本。并将tf与idf相乘，得到每个单词的tf-idf值。
+第二个reduce过程public static class Reduce_Part2算出单词idf值：某单词在所有文本中出现次数/所有文本。并将tf与idf相乘，得到每个单词的tf-idf值。   
 第三个mapreduce过程则为将所有单词与其tf-idf值降序输出。用到了之前写过的排序函数public static class DescComparator extends WritableComparator，大致思路与project1.wordcount类似。  
 
 ## 文本向量化：[TFIDF](https://github.com/GongRuqin/bigdata/blob/master/TFIDF.java)  
