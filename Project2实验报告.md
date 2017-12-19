@@ -51,7 +51,7 @@ reduce过程public static class MyReducer  extends Reducer根据记下的k个训
 [朴素贝叶斯](https://github.com/GongRuqin/bigdata/blob/master/bigdata5.jar)     
 
 选取特征词执行命令：  
-**_project2.1.jar TFIDF <in> <tmp> <out> -skip <patterns>_**   
+**_project2.1.jar TFIDF [in] [tmp] [out] -skip [patterns]_**     
 其中in为原始数据集，tmp为存放第一次mapreduce即每个文本单词tf值的临时目录，每个文本一个输出文件。out为最终所有单词tf-idf值输出，放在一个文件中，降序排列。  
 特征词：  
 ![](https://github.com/GongRuqin/bigdata/blob/master/EF048926-C72B-45C1-A0CE-1DAE4D8D40C8.png)
@@ -65,7 +65,7 @@ TrainingData：[positive](https://github.com/GongRuqin/bigdata/blob/master/1)
 TestData：[test](https://github.com/GongRuqin/bigdata/blob/master/testk)
 
 KNN执行命令：  
-**_knn1.jar KNN0 [in] [out] _**   
+**_knn1.jar KNN0 [in] [out]_**   
 训练集的hdfs目录提前在代码中给出，直接读取。  
 执行结果： 
 （因为文件较大，加上hdfs无法全部加载到本地，放出部分输出）  
