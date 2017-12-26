@@ -1,0 +1,9 @@
+使用java编程，才用了之前wordcount的思路用ik分词包进行中文分词。   
+利用老师给的java8代码进行了一定修改，调用分词函数，进行wordcount。  
+代码：   
+[WordCount](https://github.com/GongRuqin/bigdata/blob/master/spark.java)   
+测试集：采用project1的download_data部分数据，共含100个txt。   
+![](https://github.com/GongRuqin/bigdata/blob/master/test1.png)
+运行结果：   
+![](https://github.com/GongRuqin/bigdata/blob/master/spark1.png)
+![](https://github.com/GongRuqin/bigdata/blob/master/spark.2.png)
