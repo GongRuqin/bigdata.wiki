@@ -6,4 +6,4 @@
 ![](https://github.com/GongRuqin/bigdata/blob/master/test1.png)
 运行结果：   
 ![](https://github.com/GongRuqin/bigdata/blob/master/spark1.png)
-![](https://github.com/GongRuqin/bigdata/blob/master/spark.2.png)
+![](https://github.com/GongRuqin/bigdata/blob/master/spark2.png)
